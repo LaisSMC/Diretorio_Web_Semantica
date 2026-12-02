@@ -6,7 +6,7 @@ Trabalho acadêmico demonstrativo, baseado nos modelos HTML/CSS fornecidos pelo 
 - Hugo de Souza Frisch
 - Laís de Souza Martins Cano
 
-## Endereços (preencher após publicar)
+## Endereços
 - Site: https://LaisSMC.github.io/Diretorio-Web-Semantica/
 - RDF: https://LaisSMC.github.io/Diretorio-Web-Semantica/dados.ttl
 - Ontologia: https://LaisSMC.github.io/Diretorio-Web-Semantica/ontologia.owl
